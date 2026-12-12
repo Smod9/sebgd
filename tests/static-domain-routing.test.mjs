@@ -22,8 +22,8 @@ test("migrated static domains use the publisher while existing app aliases remai
   assert.equal(rules.hostedSiteName("shift.sebgd.com"), "shift");
   assert.equal(rules.validateSiteName("maze"), "maze");
   assert.equal(rules.hostedSiteName("maze.sebgd.com"), "maze");
-  for (const name of ["cat", "dojo", "marbles", "bv", "sls", "schem", "www", "admin"]) assert.throws(() => rules.validateSiteName(name), /reserved/);
-  for (const name of ["cat", "dojo", "marbles", "bv", "sls", "schem", "www"]) assert.equal(rules.hostedSiteName(`${name}.sebgd.com`), null);
+  for (const name of ["cat", "dojo", "marbles", "projectzero", "bv", "sls", "schem", "www", "admin"]) assert.throws(() => rules.validateSiteName(name), /reserved/);
+  for (const name of ["cat", "dojo", "marbles", "projectzero", "bv", "sls", "schem", "www"]) assert.equal(rules.hostedSiteName(`${name}.sebgd.com`), null);
   const config = loadSource("next.config.ts").default;
   const redirects = config.redirects();
   assert.ok(!redirects.some((redirect) => redirect.has.some((condition) => condition.value === "shift.sebgd.com")));

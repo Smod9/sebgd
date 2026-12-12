@@ -107,8 +107,8 @@ metadata may set `gallery_position` (zero-based) to keep its placement independe
 of posting dates, including Luumi in the second slot. Requested site changes now
 ship live after practical checks and public verification, per Seb's preference.
 
-Project subdomains are recorded in `content/project-domains.json`. Seven are native
-aliases on their existing Vercel projects. `shift.sebgd.com` serves Read the Shift
+Project subdomains are recorded in `content/project-domains.json`. Native aliases such as
+`projectzero.sebgd.com` stay on their existing Vercel projects. `shift.sebgd.com` serves Read the Shift
 through the static publisher, and `cat.sebgd.com` redirects to Luumi's official
 landing page. The recovered sailing visualization is kept in
 `static-sites/read-the-shift/`; see `static-sites/README.md` for provenance and
